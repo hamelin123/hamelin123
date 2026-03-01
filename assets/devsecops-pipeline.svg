@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="dpHeaderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+    <linearGradient id="dpSideGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    <linearGradient id="dpGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e"/>
+      <stop offset="100%" style="stop-color:#16a34a"/>
+    </linearGradient>
+    <linearGradient id="dpOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316"/>
+      <stop offset="100%" style="stop-color:#ea580c"/>
+    </linearGradient>
+    <linearGradient id="dpBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#2563eb"/>
+    </linearGradient>
+    <linearGradient id="dpPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="dpRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ef4444"/>
+      <stop offset="100%" style="stop-color:#dc2626"/>
+    </linearGradient>
+    <linearGradient id="dpCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06b6d4"/>
+      <stop offset="100%" style="stop-color:#0891b2"/>
+    </linearGradient>
+    <filter id="dpShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.15"/>
+    </filter>
+    <filter id="dpGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#22c55e" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="#0f172a"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="48" fill="url(#dpHeaderGrad)"/>
+  <rect x="0" y="48" width="800" height="1" fill="#334155"/>
+
+  <!-- GitLab logo area -->
+  <rect x="12" y="10" width="28" height="28" rx="6" fill="#e24329"/>
+  <text x="48" y="30" font-family="Segoe UI, Arial" font-size="14" fill="white" font-weight="bold">GitLab CI/CD</text>
+  <text x="160" y="30" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">DevSecOps Pipeline</text>
+
+  <!-- Header right -->
+  <rect x="560" y="12" width="70" height="24" rx="12" fill="#22c55e" opacity="0.15"/>
+  <circle cx="576" cy="24" r="4" fill="#22c55e" filter="url(#dpGlow)"/>
+  <text x="586" y="29" font-family="Segoe UI, Arial" font-size="10" fill="#22c55e">Active</text>
+
+  <rect x="640" y="12" width="60" height="24" rx="4" fill="#334155"/>
+  <text x="651" y="29" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8">Stages</text>
+
+  <rect x="710" y="12" width="75" height="24" rx="4" fill="#334155"/>
+  <text x="720" y="29" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8">Pipelines</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="49" width="170" height="451" fill="url(#dpSideGrad)"/>
+  <rect x="170" y="49" width="1" height="451" fill="#334155"/>
+
+  <!-- Sidebar items -->
+  <rect x="0" y="60" width="170" height="34" fill="rgba(59,130,246,0.1)"/>
+  <rect x="0" y="60" width="3" height="34" fill="#3b82f6"/>
+  <text x="20" y="82" font-family="Segoe UI, Arial" font-size="11" fill="#3b82f6" font-weight="600">Pipelines</text>
+
+  <text x="20" y="114" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">Jobs</text>
+  <text x="20" y="142" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">Schedules</text>
+  <text x="20" y="170" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">Test Cases</text>
+
+  <rect x="12" y="192" width="146" height="1" fill="#334155"/>
+  <text x="14" y="212" font-family="Segoe UI, Arial" font-size="9" fill="#475569" font-weight="600">SECURITY</text>
+
+  <text x="20" y="234" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">SAST Results</text>
+  <text x="20" y="262" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">DAST Reports</text>
+  <text x="20" y="290" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">Container Scan</text>
+  <text x="20" y="318" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">Dependencies</text>
+
+  <rect x="12" y="340" width="146" height="1" fill="#334155"/>
+  <text x="14" y="360" font-family="Segoe UI, Arial" font-size="9" fill="#475569" font-weight="600">DEPLOYMENT</text>
+
+  <text x="20" y="382" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">Environments</text>
+  <text x="20" y="410" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">Releases</text>
+  <text x="20" y="438" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">ArgoCD Sync</text>
+
+  <!-- Main Content -->
+  <!-- Pipeline Header -->
+  <text x="190" y="78" font-family="Segoe UI, Arial" font-size="15" fill="white" font-weight="bold">Pipeline #1247</text>
+  <text x="190" y="96" font-family="Segoe UI, Arial" font-size="10" fill="#64748b">main - commit abc1234 - "feat: add user auth module" - 4 min ago</text>
+
+  <!-- Pipeline Stage Flow -->
+  <!-- Stage: Build -->
+  <rect x="190" y="112" width="115" height="80" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#dpShadow)"/>
+  <rect x="190" y="112" width="115" height="4" rx="2" fill="url(#dpGreen)"/>
+  <text x="206" y="138" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8" font-weight="600">BUILD</text>
+  <circle cx="284" cy="133" r="8" fill="#22c55e" opacity="0.15"/>
+  <text x="280" y="137" font-family="Segoe UI, Arial" font-size="10" fill="#22c55e">&#10003;</text>
+  <text x="206" y="156" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">Docker Build</text>
+  <text x="206" y="170" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">Unit Tests</text>
+  <text x="206" y="184" font-family="Segoe UI, Arial" font-size="9" fill="#475569">1m 23s</text>
+
+  <!-- Arrow -->
+  <line x1="305" y1="152" x2="322" y2="152" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="320,148 328,152 320,156" fill="#334155"/>
+
+  <!-- Stage: Security Scan -->
+  <rect x="330" y="112" width="115" height="80" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#dpShadow)"/>
+  <rect x="330" y="112" width="115" height="4" rx="2" fill="url(#dpGreen)"/>
+  <text x="346" y="138" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8" font-weight="600">SECURITY</text>
+  <circle cx="424" cy="133" r="8" fill="#22c55e" opacity="0.15"/>
+  <text x="420" y="137" font-family="Segoe UI, Arial" font-size="10" fill="#22c55e">&#10003;</text>
+  <text x="346" y="156" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">SonarQube SAST</text>
+  <text x="346" y="170" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">Trivy Image Scan</text>
+  <text x="346" y="184" font-family="Segoe UI, Arial" font-size="9" fill="#475569">2m 05s</text>
+
+  <!-- Arrow -->
+  <line x1="445" y1="152" x2="462" y2="152" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="460,148 468,152 460,156" fill="#334155"/>
+
+  <!-- Stage: Test -->
+  <rect x="470" y="112" width="115" height="80" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#dpShadow)"/>
+  <rect x="470" y="112" width="115" height="4" rx="2" fill="url(#dpGreen)"/>
+  <text x="486" y="138" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8" font-weight="600">TEST</text>
+  <circle cx="564" cy="133" r="8" fill="#22c55e" opacity="0.15"/>
+  <text x="560" y="137" font-family="Segoe UI, Arial" font-size="10" fill="#22c55e">&#10003;</text>
+  <text x="486" y="156" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">Integration Tests</text>
+  <text x="486" y="170" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">E2E Tests</text>
+  <text x="486" y="184" font-family="Segoe UI, Arial" font-size="9" fill="#475569">3m 12s</text>
+
+  <!-- Arrow -->
+  <line x1="585" y1="152" x2="602" y2="152" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="600,148 608,152 600,156" fill="#334155"/>
+
+  <!-- Stage: Deploy -->
+  <rect x="610" y="112" width="115" height="80" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#dpShadow)"/>
+  <rect x="610" y="112" width="115" height="4" rx="2" fill="url(#dpOrange)"/>
+  <text x="626" y="138" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8" font-weight="600">DEPLOY</text>
+  <circle cx="704" cy="133" r="8" fill="#f97316" opacity="0.15"/>
+  <circle cx="704" cy="133" r="3" fill="#f97316"/>
+  <text x="626" y="156" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">ArgoCD Sync</text>
+  <text x="626" y="170" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">K8s Rolling Update</text>
+  <text x="626" y="184" font-family="Segoe UI, Arial" font-size="9" fill="#f97316">Running...</text>
+
+  <!-- Security Report Section -->
+  <rect x="190" y="208" width="350" height="280" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#dpShadow)"/>
+  <text x="210" y="236" font-family="Segoe UI, Arial" font-size="13" fill="white" font-weight="bold">Security Scan Report</text>
+  <text x="210" y="254" font-family="Segoe UI, Arial" font-size="10" fill="#64748b">SonarQube + Trivy + CodeQL</text>
+
+  <!-- Severity badges -->
+  <rect x="210" y="268" width="70" height="22" rx="4" fill="#dc2626" opacity="0.15"/>
+  <text x="222" y="284" font-family="Segoe UI, Arial" font-size="10" fill="#ef4444" font-weight="600">Critical: 0</text>
+
+  <rect x="290" y="268" width="55" height="22" rx="4" fill="#f97316" opacity="0.15"/>
+  <text x="300" y="284" font-family="Segoe UI, Arial" font-size="10" fill="#f97316" font-weight="600">High: 1</text>
+
+  <rect x="355" y="268" width="70" height="22" rx="4" fill="#eab308" opacity="0.15"/>
+  <text x="365" y="284" font-family="Segoe UI, Arial" font-size="10" fill="#eab308" font-weight="600">Medium: 3</text>
+
+  <rect x="435" y="268" width="55" height="22" rx="4" fill="#3b82f6" opacity="0.15"/>
+  <text x="447" y="284" font-family="Segoe UI, Arial" font-size="10" fill="#3b82f6" font-weight="600">Low: 7</text>
+
+  <!-- Quality Gate -->
+  <rect x="210" y="300" width="310" height="44" rx="6" fill="#0f172a"/>
+  <text x="226" y="322" font-family="Segoe UI, Arial" font-size="11" fill="#94a3b8">Quality Gate</text>
+  <rect x="400" y="310" width="60" height="22" rx="11" fill="#22c55e" opacity="0.15"/>
+  <text x="414" y="326" font-family="Segoe UI, Arial" font-size="10" fill="#22c55e" font-weight="bold">Passed</text>
+  <text x="226" y="338" font-family="Segoe UI, Arial" font-size="9" fill="#475569">Coverage: 87.3% | Duplications: 1.2% | Bugs: 0</text>
+
+  <!-- Scan Items -->
+  <rect x="210" y="354" width="310" height="34" rx="4" fill="#0f172a"/>
+  <circle cx="228" cy="371" r="6" fill="#22c55e" opacity="0.2"/>
+  <text x="225" y="375" font-family="Segoe UI, Arial" font-size="8" fill="#22c55e">&#10003;</text>
+  <text x="242" y="375" font-family="Segoe UI, Arial" font-size="10" fill="#cbd5e1">Container Image Scan</text>
+  <text x="440" y="375" font-family="Segoe UI, Arial" font-size="9" fill="#22c55e">No CVEs found</text>
+
+  <rect x="210" y="394" width="310" height="34" rx="4" fill="#0f172a"/>
+  <circle cx="228" cy="411" r="6" fill="#22c55e" opacity="0.2"/>
+  <text x="225" y="415" font-family="Segoe UI, Arial" font-size="8" fill="#22c55e">&#10003;</text>
+  <text x="242" y="415" font-family="Segoe UI, Arial" font-size="10" fill="#cbd5e1">Dependency Check</text>
+  <text x="440" y="415" font-family="Segoe UI, Arial" font-size="9" fill="#22c55e">All secure</text>
+
+  <rect x="210" y="434" width="310" height="34" rx="4" fill="#0f172a"/>
+  <circle cx="228" cy="451" r="6" fill="#f97316" opacity="0.2"/>
+  <text x="225" y="455" font-family="Segoe UI, Arial" font-size="8" fill="#f97316">!</text>
+  <text x="242" y="455" font-family="Segoe UI, Arial" font-size="10" fill="#cbd5e1">Secret Detection</text>
+  <text x="440" y="455" font-family="Segoe UI, Arial" font-size="9" fill="#f97316">1 warning</text>
+
+  <!-- ArgoCD Deployment Panel -->
+  <rect x="556" y="208" width="232" height="280" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#dpShadow)"/>
+  <text x="576" y="236" font-family="Segoe UI, Arial" font-size="13" fill="white" font-weight="bold">ArgoCD Deployment</text>
+  <text x="576" y="254" font-family="Segoe UI, Arial" font-size="10" fill="#64748b">Kubernetes Cluster Status</text>
+
+  <!-- App Status -->
+  <rect x="570" y="268" width="204" height="50" rx="6" fill="#0f172a"/>
+  <text x="586" y="288" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8">App Status</text>
+  <circle cx="586" cy="306" r="4" fill="#f97316"/>
+  <text x="596" y="310" font-family="Segoe UI, Arial" font-size="10" fill="#f97316" font-weight="600">Syncing</text>
+  <text x="660" y="310" font-family="Segoe UI, Arial" font-size="9" fill="#475569">v2.4.1 → v2.5.0</text>
+
+  <!-- Pods -->
+  <rect x="570" y="326" width="204" height="38" rx="6" fill="#0f172a"/>
+  <text x="586" y="345" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8">Pods</text>
+  <circle cx="640" cy="341" r="5" fill="#22c55e"/>
+  <circle cx="656" cy="341" r="5" fill="#22c55e"/>
+  <circle cx="672" cy="341" r="5" fill="#22c55e"/>
+  <circle cx="688" cy="341" r="5" fill="#f97316"/>
+  <text x="700" y="345" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">3/4</text>
+
+  <!-- Resources -->
+  <text x="576" y="384" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8" font-weight="600">Resources</text>
+
+  <rect x="570" y="392" width="204" height="28" rx="4" fill="#0f172a"/>
+  <text x="586" y="411" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">Deployment</text>
+  <text x="700" y="411" font-family="Segoe UI, Arial" font-size="9" fill="#22c55e">Healthy</text>
+
+  <rect x="570" y="424" width="204" height="28" rx="4" fill="#0f172a"/>
+  <text x="586" y="443" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">Service</text>
+  <text x="700" y="443" font-family="Segoe UI, Arial" font-size="9" fill="#22c55e">Healthy</text>
+
+  <rect x="570" y="456" width="204" height="28" rx="4" fill="#0f172a"/>
+  <text x="586" y="475" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">Ingress</text>
+  <text x="694" y="475" font-family="Segoe UI, Arial" font-size="9" fill="#f97316">Syncing</text>
+</svg>
