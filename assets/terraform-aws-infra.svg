@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="tfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc"/>
+      <stop offset="100%" style="stop-color:#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="tfHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#232f3e"/>
+      <stop offset="100%" style="stop-color:#37475a"/>
+    </linearGradient>
+    <linearGradient id="tfPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7b42bc"/>
+      <stop offset="100%" style="stop-color:#5c2d91"/>
+    </linearGradient>
+    <linearGradient id="tfOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9900"/>
+      <stop offset="100%" style="stop-color:#ec7211"/>
+    </linearGradient>
+    <linearGradient id="tfBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#2563eb"/>
+    </linearGradient>
+    <linearGradient id="tfGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e"/>
+      <stop offset="100%" style="stop-color:#16a34a"/>
+    </linearGradient>
+    <filter id="tfShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#tfBg)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="48" fill="url(#tfHeader)"/>
+  <rect x="12" y="10" width="28" height="28" rx="4" fill="url(#tfPurple)"/>
+  <text x="18" y="30" font-family="Segoe UI, Arial" font-size="12" fill="white" font-weight="bold">TF</text>
+  <text x="48" y="22" font-family="Segoe UI, Arial" font-size="14" fill="white" font-weight="bold">Terraform</text>
+  <text x="48" y="38" font-family="Segoe UI, Arial" font-size="10" fill="#94a3b8">AWS Infrastructure</text>
+
+  <!-- AWS badge -->
+  <rect x="600" y="10" width="80" height="28" rx="4" fill="url(#tfOrange)"/>
+  <text x="616" y="29" font-family="Segoe UI, Arial" font-size="11" fill="white" font-weight="bold">AWS</text>
+
+  <!-- Env selector -->
+  <rect x="694" y="10" width="90" height="28" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="706" y="29" font-family="Segoe UI, Arial" font-size="10" fill="white">Production</text>
+
+  <!-- Title Section -->
+  <text x="24" y="80" font-family="Segoe UI, Arial" font-size="16" fill="#1e293b" font-weight="bold">Infrastructure Architecture</text>
+  <text x="24" y="98" font-family="Segoe UI, Arial" font-size="11" fill="#64748b">Multi-environment AWS setup with Terraform IaC</text>
+
+  <!-- VPC Box -->
+  <rect x="24" y="112" width="752" height="376" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#tfShadow)"/>
+  <rect x="34" y="118" width="60" height="20" rx="4" fill="#232f3e"/>
+  <text x="42" y="132" font-family="Segoe UI, Arial" font-size="9" fill="white" font-weight="600">VPC</text>
+  <text x="100" y="132" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">10.0.0.0/16 | ap-southeast-1</text>
+
+  <!-- Public Subnet -->
+  <rect x="44" y="148" width="340" height="160" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="56" y="168" font-family="Segoe UI, Arial" font-size="10" fill="#2563eb" font-weight="600">Public Subnet (10.0.1.0/24)</text>
+
+  <!-- ALB -->
+  <rect x="60" y="180" width="130" height="56" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <rect x="60" y="180" width="130" height="4" rx="2" fill="url(#tfOrange)"/>
+  <circle cx="82" cy="210" r="10" fill="#fff7ed"/>
+  <text x="77" y="214" font-family="Segoe UI, Arial" font-size="9" fill="#ec7211" font-weight="bold">ALB</text>
+  <text x="100" y="206" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="600">Load Balancer</text>
+  <text x="100" y="220" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">Application LB</text>
+
+  <!-- NAT Gateway -->
+  <rect x="210" y="180" width="130" height="56" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <rect x="210" y="180" width="130" height="4" rx="2" fill="url(#tfGreen)"/>
+  <circle cx="232" cy="210" r="10" fill="#f0fdf4"/>
+  <text x="225" y="214" font-family="Segoe UI, Arial" font-size="9" fill="#16a34a" font-weight="bold">NG</text>
+  <text x="250" y="206" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="600">NAT Gateway</text>
+  <text x="250" y="220" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">Internet Access</text>
+
+  <!-- Bastion -->
+  <rect x="60" y="248" width="130" height="48" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <circle cx="82" cy="272" r="10" fill="#faf5ff"/>
+  <text x="77" y="276" font-family="Segoe UI, Arial" font-size="9" fill="#7c3aed" font-weight="bold">B</text>
+  <text x="100" y="268" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="600">Bastion Host</text>
+  <text x="100" y="282" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">SSH Jump Server</text>
+
+  <!-- Internet Gateway icon -->
+  <rect x="210" y="248" width="130" height="48" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <circle cx="232" cy="272" r="10" fill="#fff7ed"/>
+  <text x="226" y="276" font-family="Segoe UI, Arial" font-size="9" fill="#ec7211" font-weight="bold">IG</text>
+  <text x="250" y="268" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="600">Internet GW</text>
+  <text x="250" y="282" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">Ingress/Egress</text>
+
+  <!-- Private Subnet -->
+  <rect x="404" y="148" width="360" height="325" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+  <text x="416" y="168" font-family="Segoe UI, Arial" font-size="10" fill="#dc2626" font-weight="600">Private Subnet (10.0.2.0/24)</text>
+
+  <!-- EKS Cluster -->
+  <rect x="420" y="180" width="328" height="130" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <rect x="420" y="180" width="328" height="4" rx="2" fill="url(#tfBlue)"/>
+  <text x="440" y="206" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b" font-weight="bold">EKS Cluster</text>
+  <text x="440" y="222" font-family="Segoe UI, Arial" font-size="9" fill="#64748b">Kubernetes v1.28 | Auto-scaling enabled</text>
+
+  <!-- Worker nodes -->
+  <rect x="436" y="234" width="92" height="62" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="452" cy="252" r="6" fill="#22c55e"/>
+  <text x="464" y="256" font-family="Segoe UI, Arial" font-size="9" fill="#1e293b" font-weight="600">Node 1</text>
+  <text x="446" y="272" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">m5.xlarge</text>
+  <text x="446" y="284" font-family="Segoe UI, Arial" font-size="8" fill="#22c55e">Running</text>
+
+  <rect x="538" y="234" width="92" height="62" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="554" cy="252" r="6" fill="#22c55e"/>
+  <text x="566" y="256" font-family="Segoe UI, Arial" font-size="9" fill="#1e293b" font-weight="600">Node 2</text>
+  <text x="548" y="272" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">m5.xlarge</text>
+  <text x="548" y="284" font-family="Segoe UI, Arial" font-size="8" fill="#22c55e">Running</text>
+
+  <rect x="640" y="234" width="92" height="62" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="656" cy="252" r="6" fill="#22c55e"/>
+  <text x="668" y="256" font-family="Segoe UI, Arial" font-size="9" fill="#1e293b" font-weight="600">Node 3</text>
+  <text x="650" y="272" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">m5.xlarge</text>
+  <text x="650" y="284" font-family="Segoe UI, Arial" font-size="8" fill="#22c55e">Running</text>
+
+  <!-- RDS -->
+  <rect x="420" y="324" width="158" height="70" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <rect x="420" y="324" width="158" height="4" rx="2" fill="url(#tfPurple)"/>
+  <circle cx="442" cy="354" r="10" fill="#faf5ff"/>
+  <text x="434" y="358" font-family="Segoe UI, Arial" font-size="9" fill="#7c3aed" font-weight="bold">RDS</text>
+  <text x="460" y="350" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="600">PostgreSQL</text>
+  <text x="460" y="366" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">Multi-AZ | db.r5.large</text>
+  <text x="460" y="380" font-family="Segoe UI, Arial" font-size="8" fill="#22c55e">Available</text>
+
+  <!-- ElastiCache -->
+  <rect x="590" y="324" width="158" height="70" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <rect x="590" y="324" width="158" height="4" rx="2" fill="#dc2626"/>
+  <circle cx="612" cy="354" r="10" fill="#fef2f2"/>
+  <text x="605" y="358" font-family="Segoe UI, Arial" font-size="9" fill="#dc2626" font-weight="bold">EC</text>
+  <text x="630" y="350" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="600">ElastiCache</text>
+  <text x="630" y="366" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">Redis | cache.r5.large</text>
+  <text x="630" y="380" font-family="Segoe UI, Arial" font-size="8" fill="#22c55e">Available</text>
+
+  <!-- S3 + CloudWatch row -->
+  <rect x="420" y="406" width="158" height="56" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <circle cx="442" cy="434" r="10" fill="#f0fdf4"/>
+  <text x="436" y="438" font-family="Segoe UI, Arial" font-size="9" fill="#16a34a" font-weight="bold">S3</text>
+  <text x="460" y="430" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="600">S3 Buckets</text>
+  <text x="460" y="444" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">Assets + Logs + Backup</text>
+
+  <rect x="590" y="406" width="158" height="56" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <circle cx="612" cy="434" r="10" fill="#fff7ed"/>
+  <text x="604" y="438" font-family="Segoe UI, Arial" font-size="9" fill="#ec7211" font-weight="bold">CW</text>
+  <text x="630" y="430" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="600">CloudWatch</text>
+  <text x="630" y="444" font-family="Segoe UI, Arial" font-size="8" fill="#64748b">Monitoring + Alarms</text>
+
+  <!-- Connection arrows: ALB -> EKS -->
+  <line x1="190" y1="208" x2="420" y2="240" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <polygon points="418,236 424,240 418,244" fill="#94a3b8"/>
+
+  <!-- Terraform state info -->
+  <rect x="44" y="318" width="340" height="150" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#tfShadow)"/>
+  <rect x="44" y="318" width="340" height="4" rx="2" fill="url(#tfPurple)"/>
+  <text x="64" y="346" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b" font-weight="bold">Terraform State</text>
+
+  <rect x="60" y="358" width="308" height="28" rx="4" fill="#f8fafc"/>
+  <text x="74" y="377" font-family="Segoe UI, Arial" font-size="10" fill="#64748b">Resources managed</text>
+  <text x="310" y="377" font-family="Segoe UI, Arial" font-size="10" fill="#1e293b" font-weight="bold">47</text>
+
+  <rect x="60" y="392" width="308" height="28" rx="4" fill="#f8fafc"/>
+  <text x="74" y="411" font-family="Segoe UI, Arial" font-size="10" fill="#64748b">Last apply</text>
+  <text x="245" y="411" font-family="Segoe UI, Arial" font-size="10" fill="#22c55e" font-weight="600">Applied 2h ago</text>
+
+  <rect x="60" y="426" width="308" height="28" rx="4" fill="#f8fafc"/>
+  <text x="74" y="445" font-family="Segoe UI, Arial" font-size="10" fill="#64748b">Drift detected</text>
+  <text x="310" y="445" font-family="Segoe UI, Arial" font-size="10" fill="#22c55e" font-weight="bold">None</text>
+</svg>

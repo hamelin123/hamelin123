@@ -116,15 +116,38 @@ A passionate Full Stack Software Developer with hands-on experience building eff
 
 ### DevOps & Infrastructure
 
-<div align="center">
+#### Secure CI/CD Pipeline
+A DevSecOps pipeline with integrated security scanning (SonarQube, Trivy, CodeQL), quality gates, and automated GitOps deployment via ArgoCD to Kubernetes.
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [**Secure CI/CD Pipeline**](https://github.com/hamelin123/devsecops-pipeline-demo) | DevSecOps pipeline with integrated security scanning and GitOps deployment | GitLab CI/CD, ArgoCD, Kubernetes, SonarQube, Trivy |
-| [**AWS Infrastructure with Terraform**](https://github.com/hamelin123/terraform-aws-infra-demo) | Complete AWS infrastructure provisioning using Infrastructure as Code | Terraform, AWS EKS, RDS, VPC, S3 |
-| [**Kubernetes Monitoring Stack**](https://github.com/hamelin123/k8s-monitoring-stack-demo) | Comprehensive monitoring solution for Kubernetes clusters | Prometheus, Grafana, AlertManager, Docker |
+**Tech:** GitLab CI/CD, ArgoCD, Kubernetes, Helm, SonarQube, Trivy
 
-</div>
+[![GitHub](https://img.shields.io/badge/View_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hamelin123/devsecops-pipeline-demo)
+
+![DevSecOps Pipeline](./assets/devsecops-pipeline.svg)
+
+---
+
+#### AWS Infrastructure with Terraform
+Complete AWS infrastructure provisioning using Infrastructure as Code. Multi-environment setup (Dev, Staging, Production) with EKS, RDS Multi-AZ, and comprehensive monitoring.
+
+**Tech:** Terraform, AWS EKS, RDS, VPC, S3, CloudWatch, Auto Scaling
+
+[![GitHub](https://img.shields.io/badge/View_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hamelin123/terraform-aws-infra-demo)
+
+![Terraform AWS Infrastructure](./assets/terraform-aws-infra.svg)
+
+---
+
+#### Kubernetes Monitoring Stack
+Comprehensive observability solution for Kubernetes clusters with real-time metrics, custom dashboards, and multi-channel alerting (Slack, Email).
+
+**Tech:** Prometheus, Grafana, AlertManager, Kubernetes, Docker, Node Exporter
+
+[![GitHub](https://img.shields.io/badge/View_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hamelin123/k8s-monitoring-stack-demo)
+
+![Kubernetes Monitoring Stack](./assets/k8s-monitoring-stack.svg)
+
+---
 
 ### Web Applications
 
